@@ -1,12 +1,16 @@
 Welcome to the KmongServer wiki!
 
-Home 화면
+✔️✔️ Home 화면 ✔️✔️
+
 
 📌 [배너 이미지](https://github.com/ClientXDesign-Seminar-Kmong/KmongServer/wiki/%EB%B0%B0%EB%84%88-%EC%9D%B4%EB%AF%B8%EC%A7%80)
 
 📌 [디자인/프로그래밍 추천](https://github.com/ClientXDesign-Seminar-Kmong/KmongServer/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EC%B6%94%EC%B2%9C)
 
-Service Detail 화면
+
+
+✔️✔️ Service Detail 화면 ✔️✔️ 
+
 
 📌 [서비스 상단](https://github.com/ClientXDesign-Seminar-Kmong/KmongServer/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EB%8B%A8)
 
