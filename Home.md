@@ -1,5 +1,10 @@
 Welcome to the KmongServer wiki!
 
+| ERD |
+| ------- |
+|<img width="300" alt="ERD" src="https://user-images.githubusercontent.com/45225513/101274099-93fc8780-37de-11eb-9c68-c7aa6449ea2a.png">|
+
+
 ✔️✔️ Home 화면 ✔️✔️
 
 
