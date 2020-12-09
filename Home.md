@@ -1,7 +1,7 @@
 Welcome to the **KmongServer** wiki!
 
 
-**👉👉 Base URL : 13.209.229.197**
+**👉👉 Base URL : 13.209.229.197:3000**
 
 
 **기본 ServiceId는 5입니다. 현재 데이터가 serviceidx=5에 존재**
